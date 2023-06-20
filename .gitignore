@@ -12,7 +12,6 @@ use-shopping-cart/stats/react.html
 
 # Private environment variables
 !.env.example
-.env*
 
 # Caches
 *.cache*/
@@ -23,7 +22,6 @@ use-shopping-cart/stats/react.html
 
 # Editor configs
 .idea/
-.vscode/
 
 # Logs
 npm-debug.log*
@@ -57,3 +55,6 @@ coverage
 # Build file for UMD
 examples/umd/src/use-shopping-cart.umd.js
 use-shopping-cart/use-shopping-cart-v*.tgz
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat

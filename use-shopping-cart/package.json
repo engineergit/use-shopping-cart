@@ -46,8 +46,8 @@
     "test": "jest --runInBand",
     "test:watch": "jest --watch",
     "test:types": "tsc --noEmit type-tests/* --jsx react-jsx",
-    "build": "rollup -c",
-    "build:watch": "rollup -c -w",
+    "build": "node init && rollup -c",
+    "build:watch": "node init && rollup -c -w",
     "prepublishOnly": "pnpm build",
     "lint": "eslint '**/*.js'",
     "lint:fix": "eslint --fix '**/*.js'"
